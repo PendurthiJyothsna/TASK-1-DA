@@ -1,2 +1,1 @@
-Python
-Tools: VScode or Spyder
+pytest>=7.0
